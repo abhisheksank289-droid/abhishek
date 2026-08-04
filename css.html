@@ -1,11 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>position</title>
 </head>
+<style>
+.box {
+  width: 150px;
+  height: 60px;
+  background: lightblue;
+  margin: 10px;
+}
+
+.static {
+  position: static;
+}
+.relative {
+  position: relative;
+  top: 20px;
+  left: 30px;
+  background: lightgreen;
+}
+.container {
+  position: relative;
+  width: 300px;
+  height: 200px;
+  background: #eee;
+}
+
+.absolute {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 100px;
+  height: 50px;
+  background: orange;
+}
+.fixed-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 20px;
+}
+
+.sticky-header {
+  position: sticky;
+  top: 0;
+  background: white;
+  padding: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+</style>
 <body>
-    <h1> my name is abhishek</h1>
-</body>
+  <div class="box static">Static Box</div>
+  <div class="box relative">Relative Box</div>
+
+</body><div class="container">
+  <div class="box absolute">Absolute Box</div>
+  <div class="fixed">I'm Fixed</div><h2 class="sticky">Sticky Header</h2>
+<p>Lots of content here...</p>
+
+</div>
 </html>
+
+ 
